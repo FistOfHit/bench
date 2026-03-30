@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "date": "2026-03-30T10:19:24Z",
+    "updates": [
+      {
+        "name": "hpc-benchmarks",
+        "from": "24.03",
+        "to": "26.02"
+      },
+      {
+        "name": "intel-hpckit",
+        "from": "latest",
+        "to": "2024.2.0-devel-ubuntu22.04"
+      },
+      {
+        "name": "cuda-toolkit",
+        "from": "12.0",
+        "to": "13.2"
+      },
+      {
+        "name": "libnccl2",
+        "from": "2.29.3",
+        "to": "2.29.7"
+      },
+      {
+        "name": "nvidia-container-toolkit",
+        "from": "v1.18.2",
+        "to": "v1.19.0"
+      },
+      {
+        "name": "pre-commit-hooks",
+        "from": "(multiple)",
+        "to": "latest"
+      }
+    ]
+  }
+]
